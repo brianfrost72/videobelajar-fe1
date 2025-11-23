@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Belajar By Brian Steven | 17020</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/img/favicon.png" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Tombol Scroll ke Atas -->
+    <button id="scrollTopBtn" title="Kembali ke Atas">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <!-- <div class="nav-logo"><span style="color:orange;">Video</span>Belajar</div> close sementara  -->
+      <a href="index.html" class="logo-link">
+        <img src="assets/images/img/logo.png" alt="logo" class="logo-img" />
+      </a>
+      <!-- Tombol mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <!-- Menu utama -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="produk.html" class="active">Kategori</a></li>
+        <li id="authMenu"></li>
+      </ul>
+    </nav>
+
+    <!-- Judul -->
+    <div class="section-product-header">
+      <h2 class="section-headline">Koleksi Video Pembelajaran Unggulan</h2>
+      <p class="section-desc">
+        Jelajahi Dunia Pengetahuan Melalui Pilihan Kami!
+      </p>
+    </div>
+
+    <div class="main-container">
+      <div class="filter-container">
+        <div class="filter-header">
+          <span class="filter-title">Filter</span>
+          <button class="filter-reset" type="button">Reset</button>
+        </div>
+        <!-- BOX BIDANG STUDY -->
+        <div class="filter-box">
+          <div class="filter-box-header" id="bidang">
+            <div class="filter-box-title">
+              <i class="fa-solid fa-book icon-buku"></i>
+              <span class="filter-box-jdl bidang">Bidang Studi</span>
+            </div>
+            <button class="filter-box-toggle" aria-label="Tutup/Buka">
+              <i class="fa-solid fa-chevron-up"></i>
+            </button>
+          </div>
+          <div class="filter-checkbox-group">
+            <label class="filter-checkbox-item">
+              <input type="checkbox" id="bidang-pemasaran" value="Pemasaran" />
+              <span class="custom-checkbox"></span>
+              <span class="checkbox-label">Pemasaran</span>
+            </label>
+            <label class="filter-checkbox-item">
+              <input type="checkbox" id="bidang-digital" value="digital" />
+              <span class="custom-checkbox"></span>
+              <span class="checkbox-label">Digital & Teknologi</span>
+            </label>
+            <label class="filter-checkbox-item">
+              <input
+                type="checkbox"
+                id="bidang-pengembangan"
+                value="Pengembangan"
+              />
+              <span class="custom-checkbox"></span>
+              <span class="checkbox-label">Pengembangan Diri</span>
+            </label>
+            <label class="filter-checkbox-item">
+              <input type="checkbox" id="bidang-bisnis" value="Bisnis" />
+              <span class="custom-checkbox"></span>
+              <span class="checkbox-label">Bisnis Manajemen</span>
+            </label>
+          </div>
+        </div>
+        <!-- BOX HARGA -->
+        <div class="filter-box">
+          <div class="filter-box-header" id="harga">
+            <div class="filter-box-title">
+              <i class="fa-solid fa-tag icon-harga"></i>
+              <span class="filter-box-jdl harga">Harga</span>
+            </div>
+            <button class="filter-box-toggle" aria-label="Tutup/Buka">
+              <i class="fa-solid fa-chevron-up"></i>
+            </button>
+          </div>
+          <div class="filter-checkbox-group">
+            <label class="filter-checkbox-item">
+              <input type="checkbox" id="harga-pemasaran" value="Pemasaran" />
+              <span class="custom-checkbox"></span>
+              <span class="checkbox-label">Pemasaran</span>
+            </label>
+            <label class="filter-checkbox-item">
+              <input type="checkbox" id="harga-digital" value="Digital" />
+              <span class="custom-checkbox"></span>
+              <span class="checkbox-label">Digital & Teknologi</span>
+            </label>
+            <label class="filter-checkbox-item">
+              <input
+                type="checkbox"
+                id="harga-pengembangan"
+                value="Pengembangan"
+              />
+              <span class="custom-checkbox"></span>
+              <span class="checkbox-label">Pengembangan Diri</span>
+            </label>
+            <label class="filter-checkbox-item">
+              <input type="checkbox" id="harga-bisnis" value="Bisnis" />
+              <span class="custom-checkbox"></span>
+              <span class="checkbox-label">Bisnis Manajemen</span>
+            </label>
+          </div>
+        </div>
+        <!-- BOX RADIO -->
+        <div class="filter-box">
+          <div class="filter-box-header" id="durasi">
+            <div class="filter-box-title">
+              <i class="fa-regular fa-clock icon-durasi"></i>
+              <span class="filter-box-jdl durasi">Durasi</span>
+            </div>
+            <button class="filter-box-toggle" aria-label="Tutup/Buka">
+              <i class="fa-solid fa-chevron-up"></i>
+            </button>
+          </div>
+          <div class="filter-radio-group">
+            <label class="filter-radio-item">
+              <input type="radio" name="durasi" value="kurang-4" />
+              <span class="custom-radio"></span>
+              <span class="radio-label">Kurang dari 4 Jam</span>
+            </label>
+            <label class="filter-radio-item">
+              <input type="radio" name="durasi" value="4-8" />
+              <span class="custom-radio"></span>
+              <span class="radio-label">4 - 8 Jam</span>
+            </label>
+            <label class="filter-radio-item">
+              <input type="radio" name="durasi" value="lebih-8" />
+              <span class="custom-radio"></span>
+              <span class="radio-label">Lebih dari 8 Jam</span>
+            </label>
+          </div>
+        </div>
+      </div>
+      <!-- container filter order -->
+      <div class="main-content-container">
+        <section class="filter-bar">
+          <div class="filter-bar-inner">
+            <div class="dropdown-urutan">
+              <button class="urutan-select" type="button">
+                <span class="urutan-label">Urutkan</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="urutan-list">
+                <button type="button" data-sort="Harga Terendah">
+                  Harga Terendah
+                </button>
+                <button type="button" data-sort="Harga Tertinggi">
+                  Harga Tertinggi
+                </button>
+                <button type="button" data-sort="A-Z">A-Z</button>
+                <button type="button" data-sort="Z-A">Z-A</button>
+                <button type="button" data-sort="Rating Tertinggi">
+                  Rating Tertinggi
+                </button>
+                <button type="button" data-sort="Rating Terendah">
+                  Rating Terendah
+                </button>
+              </div>
+            </div>
+            <div class="search-container">
+              <input
+                type="text"
+                class="search-input"
+                placeholder="Cari Kelas"
+              />
+              <button type="submit" class="search-btn" aria-label="Cari">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+        <!-- Konten daftar produk/kartu, dst. -->
+        <div class="product-list-container">
+          <div class="product-list-grid" id="productGrid">
+            <!-- JS mengisi: 6 produk per halaman, isi dengan card 2 baris x 3 kolom -->
+          </div>
+        </div>
+        <div class="pagination-bar" id="paginationBar"></div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-col alamat">
+          <img
+            src="assets/images/img/logo.png"
+            alt="logo"
+            width="27%"
+            height="27%"
+          />
+          <p>Gali Potensi Anda Melalui Pembelajaran Video di hariesok.id!</p>
+          <p>Jl. Usman Effendi No. 50 Lowokwaru, Malang</p>
+          <p>+62-877-7123-1234</p>
+        </div>
+        <div class="footer-menu-row">
+          <div class="footer-col">
+            <h4>Kategori</h4>
+            <ul>
+              <li><a href="#">Digital & Teknologi</a></li>
+              <li><a href="#">Pemasaran</a></li>
+              <li><a href="#">Manajemen Bisnis</a></li>
+              <li><a href="#">Pengembangan Diri</a></li>
+              <li><a href="#">Desain</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Perusahaan</h4>
+            <ul>
+              <li><a href="#">Tentang Kami</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Kebijakan Privasi</a></li>
+              <li><a href="#">Ketentuan Layanan</a></li>
+              <li><a href="#">Contact Kami</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Komunitas</h4>
+            <ul>
+              <li><a href="#">Tips Sukses</a></li>
+              <li><a href="#">Blog</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          © 2025 Brian Steven Petrus Gultom | Harisenin.com | 17020. All Rights
+          Reserved.
+        </p>
+        <div class="social-icons">
+          <a href="#" aria-label="LinkedIn"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a href="#" aria-label="Facebook"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a href="#" aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <script src="assets/js/script.js" defer></script>
+    </footer>
+  </body>
+</html>
